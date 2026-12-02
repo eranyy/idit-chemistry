@@ -7,7 +7,10 @@
       "**/node_modules/**",
       "task.md",
       "walkthrough.md",
-      "verify_site.py"
+      "verify_site.py",
+      "backup_*",
+      "backup_*/**",
+      "*_draft.html"
     ],
     "cleanUrls": true,
     "trailingSlash": false,

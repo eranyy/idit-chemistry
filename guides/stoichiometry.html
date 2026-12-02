@@ -14,7 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="מדריך מעשי לפתרון שאלות סטוכיומטריה בכימיה לבגרות (5 יח'ל) ולמכינות קדם-אקדמיות. ניסוח תגובות, המרה למולים, זיהוי מגיב מגביל וסידור בטבלה. מאת עידית.">
     <meta name="keywords" content="סטוכיומטריה, חישובים סטוכיומטריים בכימיה, מגיב מגביל, בגרות בכימיה 5 יחידות, מורה פרטית לכימיה, עידית מורה לכימיה, טבלה סטוכיומטרית">
-    <title>איך לפתור שאלות סטוכיומטריה בכימיה | מדריך מעשי לבגרות ומכינות | עידית</title>
+    <title>מדריך לפתרון שאלות סטוכיומטריה בכימיה | עידית מורה לכימיה</title>
     
     <!-- Canonical & Social Metadata -->
     <link rel="canonical" href="https://idit-chemistry-tutor.web.app/guides/stoichiometry">
@@ -373,9 +373,110 @@
         .btn-call-article:hover {
             background: rgba(255, 255, 255, 0.1);
         }
+
+        .article-faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .article-faq-item {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.25rem;
+            transition: var(--transition);
+        }
+
+        .article-faq-item[open] {
+            border-color: var(--accent);
+            background: #FFFFFF;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .article-faq-item summary {
+            font-family: 'Rubik', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--primary);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .article-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .article-faq-item summary::after {
+            content: '+';
+            font-size: 1.35rem;
+            color: var(--accent);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .article-faq-item[open] summary::after {
+            content: '−';
+        }
+
+        .article-faq-answer {
+            margin-top: 0.85rem;
+            padding-top: 0.85rem;
+            border-top: 1px solid #E2E8F0;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--text-dark);
+        }
+
+        .related-tracks-box {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: var(--radius-sm);
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .related-tracks-box h3 {
+            margin-top: 0 !important;
+            margin-bottom: 0.75rem !important;
+            font-size: 1.2rem !important;
+            color: var(--primary) !important;
+        }
+
+        .related-tracks-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .related-track-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #FFFFFF;
+            border: 1px solid #CBD5E1;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .related-track-pill:hover {
+            border-color: var(--accent);
+            color: var(--accent-dark);
+            background: var(--accent-light);
+        }
     </style>
 
-    <!-- Structured Data (Article & HowTo Schema for GEO / AI Citations) -->
+    <!-- Structured Data (Article, HowTo, FAQPage & Breadcrumb Schema for GEO / AI Citations) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -399,7 +500,7 @@
           },
           "image": "https://idit-chemistry-tutor.web.app/assets/pomelli_og.jpg",
           "datePublished": "2026-11-06",
-          "dateModified": "2026-11-06",
+          "dateModified": "2026-12-02",
           "mainEntityOfPage": "https://idit-chemistry-tutor.web.app/guides/stoichiometry"
         },
         {
@@ -427,6 +528,36 @@
               "@type": "HowToStep",
               "name": "סידור הנתונים בטבלה סטוכיומטרית",
               "text": "מציבים את הנתונים בטבלה של התחלה, שינוי וסוף, ומחשבים את כמות התוצר הנדרשת."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://idit-chemistry-tutor.web.app/guides/stoichiometry#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "מהו מגיב מגביל בכימיה וכיצד מזהים אותו?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "מגיב מגביל (Limiting Reactant) הוא המגיב שאוזל ראשון במהלך התגובה הכימית, ולכן הוא קובע את כמות התוצרים המרבית שיכולה להיווצר. כדי לזהות אותו, מחלקים את מספר המולים ההתחלתי של כל מגיב במקדם הסטוכיומטרי שלו בניסוח התגובה המאוזן – המגיב שעבורו מתקבל הערך הקטן ביותר הוא המגיב המגביל, בעוד שהמגיב שאינו מגביל את התגובה יישאר בעודף."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "מדוע חישובים סטוכיומטריים מתבצעים במולים ולא ישירות בגרמים?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "המקדמים בניסוח התגובה הכימית מבטאים יחס בין מספר חלקיקים (אטומים, מולקולות או יונים) ולא יחס בין מסות, מאחר שלכל יסוד או תרכובת יש מסה מולרית שונה. לכן יש להמיר תחילה כל נתון של מסה, נפח או ריכוז לכמות חומר במולים (n), לבצע את המעבר הסטוכיומטרי ביחסי מולים, ורק בסיום להמיר בחזרה ליחידה המבוקשת בשאלה."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "כיצד מחשבים מספר מולים מתוך נפח תמיסה שנתון במיליליטרים?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "בנוסחת הריכוז המולרי (n = C × V), יחידת הריכוז היא מול לליטר (M), ולכן חובה להציב את הנפח בליטרים. כאשר הנפח בשאלה נתון במיליליטרים (מ\"ל), יש לחלק אותו תחילה ב-1,000 כדי להמירו לליטרים, ורק אז להכפיל בריכוז המולרי לקבלת מספר המולים."
+              }
             }
           ]
         },
@@ -701,6 +832,39 @@
                         <li><strong>התעלמות מקיומו של מגיב מגביל:</strong> בכל שאלה שבה נתונות כמויות של שני מגיבים, יש לבצע בדיקת מגיב מגביל ולא להניח שהיחס ביניהם מדויק.</li>
                         <li><strong>רישום יחידות מידה:</strong> בבחינת הבגרות נדרשת דרך פתרון מלאה ומנומקת, הכוללת יחידות מידה ברורות ליד כל ערך מספרי.</li>
                     </ul>
+
+                    <h2>שאלות נפוצות בחישובים סטוכיומטריים</h2>
+                    <div class="article-faq-list">
+                        <details class="article-faq-item">
+                            <summary>מהו מגיב מגביל בכימיה וכיצד מזהים אותו?</summary>
+                            <div class="article-faq-answer">
+                                מגיב מגביל (Limiting Reactant) הוא המגיב שאוזל ראשון במהלך התגובה הכימית, ולכן הוא קובע את כמות התוצרים המרבית שיכולה להיווצר. כדי לזהות אותו, מחלקים את מספר המולים ההתחלתי של כל מגיב במקדם הסטוכיומטרי שלו בניסוח התגובה המאוזן – המגיב שעבורו מתקבל הערך הקטן ביותר הוא המגיב המגביל, בעוד שהמגיב שאינו מגביל את התגובה יישאר בעודף.
+                            </div>
+                        </details>
+                        <details class="article-faq-item">
+                            <summary>מדוע חישובים סטוכיומטריים מתבצעים במולים ולא ישירות בגרמים?</summary>
+                            <div class="article-faq-answer">
+                                המקדמים בניסוח התגובה הכימית מבטאים יחס בין מספר חלקיקים (אטומים, מולקולות או יונים) ולא יחס בין מסות, מאחר שלכל יסוד או תרכובת יש מסה מולרית שונה. לכן יש להמיר תחילה כל נתון של מסה, נפח או ריכוז לכמות חומר במולים (<code>n</code>), לבצע את המעבר הסטוכיומטרי ביחסי מולים, ורק בסיום להמיר בחזרה ליחידה המבוקשת בשאלה.
+                            </div>
+                        </details>
+                        <details class="article-faq-item">
+                            <summary>כיצד מחשבים מספר מולים מתוך נפח תמיסה שנתון במיליליטרים?</summary>
+                            <div class="article-faq-answer">
+                                בנוסחת הריכוז המולרי (<code>n = C &times; V</code>), יחידת הריכוז היא מול לליטר (<code>M</code>), ולכן חובה להציב את הנפח בליטרים. כאשר הנפח בשאלה נתון במיליליטרים (מ"ל), יש לחלק אותו תחילה ב-1,000 כדי להמירו לליטרים, ורק אז להכפיל בריכוז המולרי לקבלת מספר המולים.
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Internal Contextual Links -->
+                    <div class="related-tracks-box">
+                        <h3>מסלולי לימוד רלוונטיים באתר:</h3>
+                        <div class="related-tracks-links">
+                            <a href="../index.html#tracks" class="related-track-pill">🎓 הכנה לבגרות בכימיה (5 יח"ל)</a>
+                            <a href="../index.html#tracks" class="related-track-pill">⚗️ כימיה כללית ומכינות קדם-אקדמיות</a>
+                            <a href="../index.html#methodology" class="related-track-pill">📘 שיטת הלימוד של עידית</a>
+                            <a href="../index.html#testimonials" class="related-track-pill">⭐ המלצות תלמידים</a>
+                        </div>
+                    </div>
 
                     <!-- Article CTA Box -->
                     <div class="article-cta-box">

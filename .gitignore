@@ -4,6 +4,7 @@ task.md
 walkthrough.md
 implementation_plan.md
 backup_*/
+*_draft.html
 
 # Firebase configs that might be generated locally
 .firebase/
