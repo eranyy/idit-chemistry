@@ -13,3 +13,5 @@ backup_*/
 Thumbs.db
 Desktop.ini
 .DS_Store
+node_modules/
+package-lock.json
