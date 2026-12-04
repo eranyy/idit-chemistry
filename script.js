@@ -882,6 +882,8 @@ ${customMessage}`;
             grid.className = 'quiz-options-grid';
             const fragment = document.createDocumentFragment();
 
+            const fragment = document.createDocumentFragment();
+
             tracksData.forEach(t => {
                 const card = document.createElement('div');
                 card.className = 'quiz-option-card';
@@ -936,6 +938,8 @@ ${customMessage}`;
 
             const grid = document.createElement('div');
             grid.className = 'quiz-options-grid';
+            const fragment = document.createDocumentFragment();
+
             const fragment = document.createDocumentFragment();
 
             currentQ.options.forEach((opt, idx) => {
