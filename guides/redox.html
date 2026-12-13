@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G0DTPLC1Z5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-G0DTPLC1Z5');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="מדריך מקצועי לחמצון-חיזור בכימיה ל-5 יח'ל ולמכינות: כללי דרגות חמצון, זיהוי מחמצן ומחזר, איזון תגובות יוניות וחיבור לסטוכיומטריה. מאת עידית.">
+    <meta name="keywords" content="חמצון חיזור, דרגות חמצון, איזון תגובות חמצון חיזור, מחמצן ומחזר, בגרות בכימיה 5 יחידות, מורה פרטית לכימיה, עידית מורה לכימיה">
+    <title>מדריך לתגובות חמצון-חיזור בכימיה | עידית מורה לכימיה</title>
+
+    <!-- Canonical & Social Metadata -->
+    <link rel="canonical" href="https://idit-chemistry-tutor.web.app/guides/redox">
+    <meta property="og:title" content="מדריך לתגובות חמצון-חיזור בכימיה | דרגות חמצון ואיזון תגובות | עידית">
+    <meta property="og:description" content="כללי קביעת דרגות חמצון, זיהוי מחמצן ומחזר, דיספרופורציונציה, איזון תגובות יוניות וחיבור לסטוכיומטריה. מאת עידית (M.Sc. מכון ויצמן).">
+    <meta property="og:url" content="https://idit-chemistry-tutor.web.app/guides/redox">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:site_name" content="עידית – מורה פרטית לכימיה">
+    <meta property="og:image" content="https://idit-chemistry-tutor.web.app/assets/pomelli_og.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="מדריך לתגובות חמצון-חיזור בכימיה | עידית">
+    <meta name="twitter:description" content="מדריך מקצועי לחמצון-חיזור בכימיה לבגרות (5 יח'ל) ולמכינות קדם-אקדמיות מאת עידית.">
+    <meta name="twitter:image" content="https://idit-chemistry-tutor.web.app/assets/pomelli_og.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧪</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../style.css?v=2.8.3">
+
+    <style>
+        .article-page {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            min-height: 100vh;
+        }
+
+        .article-wrapper {
+            padding: 2.5rem 0 5rem;
+        }
+
+        .article-card {
+            background: #FFFFFF;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(15, 32, 66, 0.08);
+            box-shadow: var(--shadow-md);
+            padding: 3.5rem 3rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .article-card {
+                padding: 2rem 1.5rem;
+                border-radius: var(--radius-sm);
+            }
+            .article-wrapper {
+                padding: 1.5rem 0 3.5rem;
+            }
+        }
+
+        .breadcrumbs {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 1.75rem;
+            flex-wrap: wrap;
+        }
+
+        .breadcrumbs a {
+            color: var(--primary-light);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .breadcrumbs a:hover {
+            color: var(--accent);
+        }
+
+        .article-badge-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.25rem;
+        }
+
+        .article-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent-dark);
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 0.35rem 0.85rem;
+            border-radius: 50px;
+        }
+
+        .article-title {
+            font-family: 'Rubik', sans-serif;
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.3;
+            margin-bottom: 1.25rem;
+        }
+
+        .article-author-meta {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #E2E8F0;
+            margin-bottom: 2.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .author-avatar-small {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--accent-light);
+            color: var(--accent-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 2px solid var(--accent);
+        }
+
+        .article-body h2 {
+            font-family: 'Rubik', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-light);
+        }
+
+        .article-body h3 {
+            font-family: 'Rubik', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-light);
+            margin: 1.75rem 0 0.75rem;
+        }
+
+        .article-body p {
+            font-size: 1.125rem;
+            line-height: 1.85;
+            margin-bottom: 1.35rem;
+            color: var(--text-dark);
+        }
+
+        .article-body ul, .article-body ol {
+            margin: 1rem 1.75rem 1.5rem 0;
+            font-size: 1.125rem;
+            line-height: 1.85;
+        }
+
+        .article-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        .article-lead {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            border-right: 4px solid var(--accent);
+            padding-right: 1.25rem;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+            background: #F8FAFC;
+            padding-top: 0.75rem;
+            padding-bottom: 0.75rem;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+        }
+
+        .callout-box {
+            background: #F8FAFC;
+            border-right: 4px solid var(--accent);
+            padding: 1.25rem 1.5rem;
+            border-radius: var(--radius-sm);
+            margin: 1.75rem 0;
+        }
+
+        .callout-box.warning {
+            background: #FFFBEB;
+            border-right-color: #F59E0B;
+        }
+
+        .callout-title {
+            font-family: 'Rubik', sans-serif;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            margin: 1.75rem 0;
+            border-radius: var(--radius-sm);
+            border: 1px solid #E2E8F0;
+        }
+
+        .stoich-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: right;
+            font-size: 1.02rem;
+        }
+
+        .stoich-table th {
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 0.9rem 1rem;
+            font-family: 'Rubik', sans-serif;
+            font-weight: 600;
+        }
+
+        .stoich-table td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #E2E8F0;
+            vertical-align: top;
+        }
+
+        .stoich-table tr:nth-child(even) td {
+            background: #F8FAFC;
+        }
+
+        .stoich-table tr.highlight-final td {
+            background: var(--accent-light);
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .reaction-banner {
+            background: #F1F5F9;
+            border: 1px solid #CBD5E1;
+            padding: 1rem;
+            border-radius: var(--radius-sm);
+            text-align: center;
+            font-family: 'Rubik', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            direction: ltr;
+            margin: 1.25rem 0;
+        }
+
+        .ltr-inline {
+            direction: ltr;
+            unicode-bidi: isolate;
+            display: inline-block;
+            font-family: 'Rubik', sans-serif;
+            font-weight: 600;
+            background: #F1F5F9;
+            padding: 0.05rem 0.4rem;
+            border-radius: 4px;
+            color: var(--primary);
+        }
+
+        .article-cta-box {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: var(--radius-md);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #FFFFFF;
+            margin-top: 3.5rem;
+        }
+
+        .article-cta-box h3 {
+            color: #FFFFFF;
+            font-size: 1.75rem;
+            font-family: 'Rubik', sans-serif;
+            margin-bottom: 0.75rem;
+        }
+
+        .article-cta-box p {
+            color: #E2E8F0;
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 1.75rem;
+        }
+
+        .article-cta-buttons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-wa-article {
+            background: #25D366;
+            color: #FFFFFF;
+            padding: 0.85rem 1.85rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Rubik', sans-serif;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+            transition: var(--transition);
+        }
+
+        .btn-wa-article:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+        }
+
+        .btn-call-article {
+            background: transparent;
+            color: #FFFFFF;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 0.85rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Rubik', sans-serif;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .btn-call-article:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .article-faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .article-faq-item {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.25rem;
+            transition: var(--transition);
+        }
+
+        .article-faq-item[open] {
+            border-color: var(--accent);
+            background: #FFFFFF;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .article-faq-item summary {
+            font-family: 'Rubik', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--primary);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .article-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .article-faq-item summary::after {
+            content: '+';
+            font-size: 1.35rem;
+            color: var(--accent);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .article-faq-item[open] summary::after {
+            content: '−';
+        }
+
+        .article-faq-answer {
+            margin-top: 0.85rem;
+            padding-top: 0.85rem;
+            border-top: 1px solid #E2E8F0;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--text-dark);
+        }
+
+        .related-tracks-box {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: var(--radius-sm);
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .related-tracks-box h3 {
+            margin-top: 0 !important;
+            margin-bottom: 0.75rem !important;
+            font-size: 1.2rem !important;
+            color: var(--primary) !important;
+        }
+
+        .related-tracks-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .related-track-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #FFFFFF;
+            border: 1px solid #CBD5E1;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .related-track-pill:hover {
+            border-color: var(--accent);
+            color: var(--accent-dark);
+            background: var(--accent-light);
+        }
+    </style>
+
+    <!-- Structured Data (Article, HowTo, FAQPage & Breadcrumb Schema for GEO / AI Citations) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://idit-chemistry-tutor.web.app/guides/redox#article",
+          "headline": "מדריך לתגובות חמצון-חיזור בכימיה: דרגות חמצון, מחמצן ומחזר ואיזון תגובות",
+          "description": "הסבר מובנה ומדויק על קביעת דרגות חמצון, זיהוי תהליכי חמצון וחיזור, תגובת דיספרופורציונציה ואיזון תגובות יוניות עם חיבור לסטוכיומטריה.",
+          "inLanguage": "he-IL",
+          "author": {
+            "@type": "Person",
+            "name": "עידית",
+            "jobTitle": "מורה פרטית לכימיה ומומחית בהוראת המדעים",
+            "url": "https://idit-chemistry-tutor.web.app/#teacher"
+          },
+          "publisher": {
+            "@type": "EducationalOrganization",
+            "name": "עידית – מורה פרטית לכימיה",
+            "url": "https://idit-chemistry-tutor.web.app"
+          },
+          "image": "https://idit-chemistry-tutor.web.app/assets/pomelli_og.jpg",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "mainEntityOfPage": "https://idit-chemistry-tutor.web.app/guides/redox"
+        },
+        {
+          "@type": "HowTo",
+          "@id": "https://idit-chemistry-tutor.web.app/guides/redox#howto",
+          "name": "כיצד לאזן ולנתח תגובת חמצון-חיזור בכימיה",
+          "description": "שלושת השלבים המובנים לקביעת דרגות חמצון, זיהוי מחמצן ומחזר ואיזון תגובות חמצון-חיזור בשיטת מעבר האלקטרונים.",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "name": "קביעת דרגות חמצון (ד\"ח)",
+              "text": "קובעים לכל אטום במגיבים ובתוצרים את דרגת החמצון שלו לפי סדר העדיפות של הכללים המקובלים."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "זיהוי החמצון, החיזור, המחמצן והמחזר",
+              "text": "מאתרים את האטומים שדרגת החמצון שלהם השתנתה: עלייה בד\"ח היא חמצון (המחזר מוסר אלקטרונים), וירידה בד\"ח היא חיזור (המחמצן מקבל אלקטרונים)."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "איזון מעבר אלקטרונים, אטומים ומטען כולל",
+              "text": "משווים בין מספר האלקטרונים שנמסרו למספר האלקטרונים שהתקבלו, מאזנים חמצן ומימן בעזרת H2O ו-H+ בתמיסה חומצית, ובודקים שמאזן המסה והמטען נשמרים."
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://idit-chemistry-tutor.web.app/guides/redox#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "מה ההבדל בין דרגת חמצון של אטום לבין מטען של יון?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "מטען של יון הוא מטען חשמלי ממשי של חלקיק שאיבד או קיבל אלקטרונים במלואם ונכתב עם המספר לפני הסימן (כמו Fe3+). לעומת זאת, דרגת חמצון היא ערך חשבונאי פורמלי המשמש גם עבור אטומים הקשורים בקשרים קוולנטיים, ונכתבת עם הסימן לפני המספר (כמו +3)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "כיצד יודעים מיד אם תגובה היא תגובת חמצון-חיזור?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "מחשבים את דרגות החמצון של האטומים במגיבים ובתוצרים. אם לפחות יסוד אחד שינה את דרגת החמצון שלו (עלה או ירד), התגובה היא תגובת חמצון-חיזור. הופעת יסוד חופשי (דרגת חמצון 0) באחד הצדדים כאשר בצד השני אותו יסוד נמצא בתרכובת מצביעה באופן מיידי על תגובת חמצון-חיזור."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "מדוע בתגובות מסוימות מופיעים יוני H+(aq) או OH-(aq) בתהליך האיזון?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "כאשר תגובת חמצון-חיזור מתרחשת בתמיסה מימית חומצית או בסיסית, מולקולות המים והיונים שבתמיסה (H+ בסביבה חומצית או OH- בסביבה בסיסית) משתתפים באופן פעיל ביצירת התוצרים ובשמירה על שימור החומר והמטען."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "דף הבית",
+              "item": "https://idit-chemistry-tutor.web.app/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "מדריכים",
+              "item": "https://idit-chemistry-tutor.web.app/#guides"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "מדריך חמצון-חיזור",
+              "item": "https://idit-chemistry-tutor.web.app/guides/redox"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="article-page">
+
+    <!-- Header Navigation -->
+    <header id="header" class="scrolled">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="../index.html" class="logo-link">
+                    <div class="logo-icon">
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 21a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2C2 12 12 2 12 2s10 10 10 19z"/><path d="M12 22V11"/><path d="M7 15h10"/></svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">עידית</span>
+                        <span class="logo-tagline">כימיה בגובה העיניים</span>
+                    </div>
+                </a>
+
+                <ul class="nav-menu">
+                    <li><a href="../index.html#tracks" class="nav-link">מסלולי לימוד</a></li>
+                    <li><a href="../index.html#methodology" class="nav-link">שיטת הלימוד</a></li>
+                    <li><a href="../index.html#guides" class="nav-link active">מדריכים</a></li>
+                    <li><a href="../index.html#location" class="nav-link">שעות ומיקום</a></li>
+                    <li><a href="../index.html#testimonials" class="nav-link">המלצות</a></li>
+                    <li><a href="../index.html#contact" class="nav-link">צור קשר</a></li>
+                </ul>
+
+                <a href="tel:050-271-9917" class="nav-contact-badge">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>050-271-9917</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="article-wrapper">
+        <div class="container">
+            <article class="article-card">
+
+                <!-- Breadcrumbs -->
+                <nav class="breadcrumbs" aria-label="פירורי לחם">
+                    <a href="../index.html">דף הבית</a>
+                    <span>&rsaquo;</span>
+                    <a href="../index.html#guides">מדריכים</a>
+                    <span>&rsaquo;</span>
+                    <span aria-current="page">מדריך חמצון-חיזור</span>
+                </nav>
+
+                <!-- Badges -->
+                <div class="article-badge-row">
+                    <span class="article-badge">הכנה לבגרות (5 יח')</span>
+                    <span class="article-badge">מכינות קדם-אקדמיות</span>
+                    <span class="article-badge">חמצון-חיזור</span>
+                </div>
+
+                <h1 class="article-title">מדריך לתגובות חמצון-חיזור בכימיה: דרגות חמצון, מחמצן ומחזר ואיזון תגובות</h1>
+
+                <!-- Author Meta -->
+                <div class="article-author-meta">
+                    <div class="author-avatar-small">ע</div>
+                    <div>
+                        <strong>מאת: עידית – מורה פרטית לכימיה</strong>
+                        <div>תואר שני M.Sc. בהוראת המדעים, מכון ויצמן למדע</div>
+                    </div>
+                </div>
+
+                <!-- Body Content -->
+                <div class="article-body">
+
+                    <p class="article-lead">
+                        הסבר מובנה ומדויק על קביעת דרגות חמצון, זיהוי המחמצן והמחזר, תגובות דיספרופורציונציה ואיזון תגובות חמצון-חיזור בשיטת מעבר האלקטרונים – שלב אחר שלב.
+                    </p>
+
+                    <h2>מבוא: מה מתרחש ברמת החלקיקים בתגובת חמצון-חיזור?</h2>
+                    <p>
+                        תגובות חמצון-חיזור (Redox) הן חלק מרכזי מתוכנית הלימודים בכימיה ברמת 5 יחידות לימוד ובקורסי כימיה כללית במכינות הקדם-אקדמיות. אנו פוגשים אותן בתהליכים יומיומיים ובתעשייה: החל מנשימה תאית והחלדת מתכות, דרך פעולת סוללות ותאי דלק, ועד טיטרציות אנליטיות במעבדה.
+                    </p>
+                    <p>
+                        ברמת החלקיקים, תגובת חמצון-חיזור היא תגובה שבה מתרחש <strong>מעבר אלקטרונים</strong> בין חלקיקים (אטומים, מולקולות או יונים):
+                    </p>
+                    <ul>
+                        <li><strong>תהליך חמצון (Oxidation):</strong> תהליך שבו חלקיק מוסר אלקטרון אחד או יותר, ולכן דרגת החמצון של האטום הרלוונטי עולה.</li>
+                        <li><strong>תהליך חיזור (Reduction):</strong> תהליך שבו חלקיק מקבל אלקטרון אחד או יותר, ולכן דרגת החמצון של האטום הרלוונטי יורדת.</li>
+                        <li><strong>מחזר (Reducing Agent):</strong> החומר המוסר אלקטרונים בתגובה (כלומר, החומר שעובר חמצון).</li>
+                        <li><strong>מחמצן (Oxidizing Agent):</strong> החומר המקבל אלקטרונים בתגובה (כלומר, החומר שעובר חיזור).</li>
+                    </ul>
+                    <p>
+                        חשוב לזכור כי תהליכי חמצון וחיזור מתרחשים תמיד במקביל: מספר האלקטרונים שנמסרים בתהליך החמצון חייב להיות שווה בדיוק למספר האלקטרונים שמתקבלים בתהליך החיזור.
+                    </p>
+
+                    <h2>שלב 1: קביעת דרגות חמצון (ד"ח)</h2>
+                    <p>
+                        כדי לעקוב אחר מעבר האלקטרונים גם בתרכובות מולקולריות (קוולנטיות), שבהן האלקטרונים אינם עוברים במלואם מיון ליון כמו בתרכובות יוניות, משתמשים במושג <strong>דרגת חמצון (Oxidation State)</strong>. דרגת החמצון היא מטען חשמלי פורמלי המיוחס לאטום בתוך מולקולה או יון, בהנחה שהקשרים הקוולנטיים היו יוניים לחלוטין לטובת האטום האלקטרושלילי יותר.
+                    </p>
+                    <div class="callout-box">
+                        <div class="callout-title">הבחנה בכתיב המדעי:</div>
+                        דרגת חמצון נכתבת עם הסימן לפני המספר (לדוגמה: <span class="ltr-inline">+2</span>, <span class="ltr-inline">-1</span>, <span class="ltr-inline">+7</span>), ואילו מטען של יון נכתב עם המספר לפני הסימן (לדוגמה: <span class="ltr-inline">Fe<sup>2+</sup></span>, <span class="ltr-inline">O<sup>2-</sup></span>).
+                    </div>
+                    <p>
+                        בטבלה הבאה מרוכזים הכללים לקביעת דרגות חמצון על פי סדר העדיפות המקובל:
+                    </p>
+
+                    <div class="table-responsive">
+                        <table class="stoich-table">
+                            <thead>
+                                <tr>
+                                    <th>כלל</th>
+                                    <th>דרגת חמצון</th>
+                                    <th>דוגמאות</th>
+                                    <th>הערות וחריגים חשובים</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>יסוד במצבו החופשי (אטום בודד או מולקולה חד-יסודית)</td>
+                                    <td><span class="ltr-inline">0</span></td>
+                                    <td><span class="ltr-inline">Fe<sub>(s)</sub>, O<sub>2(g)</sub>, S<sub>8(s)</sub>, Cl<sub>2(g)</sub></span></td>
+                                    <td>תקף לכל יסוד שלא התרכב עם יסוד אחר</td>
+                                </tr>
+                                <tr>
+                                    <td>יון חד-אטומי</td>
+                                    <td>שווה למטען היון</td>
+                                    <td>ב-<span class="ltr-inline">Na<sup>+</sup></span> הערך <span class="ltr-inline">+1</span>; ב-<span class="ltr-inline">Fe<sup>3+</sup></span> הערך <span class="ltr-inline">+3</span>; ב-<span class="ltr-inline">Cl<sup>-</sup></span> הערך <span class="ltr-inline">-1</span></td>
+                                    <td>הסימן נרשם לפני המספר</td>
+                                </tr>
+                                <tr>
+                                    <td>פלואור בתרכובות (<span class="ltr-inline">F</span>)</td>
+                                    <td><span class="ltr-inline">-1</span></td>
+                                    <td><span class="ltr-inline">HF, OF<sub>2</sub>, SF<sub>6</sub></span></td>
+                                    <td>פלואור הוא היסוד האלקטרושלילי ביותר</td>
+                                </tr>
+                                <tr>
+                                    <td>מתכות אלקליות (טור 1) בתרכובות</td>
+                                    <td><span class="ltr-inline">+1</span></td>
+                                    <td><span class="ltr-inline">NaCl, K<sub>2</sub>O, LiOH</span></td>
+                                    <td>מתכות כגון <span class="ltr-inline">Na, K, Li</span></td>
+                                </tr>
+                                <tr>
+                                    <td>מתכות אלקליות עפרוריות (טור 2) בתרכובות</td>
+                                    <td><span class="ltr-inline">+2</span></td>
+                                    <td><span class="ltr-inline">MgCl<sub>2</sub>, CaCO<sub>3</sub>, BaSO<sub>4</sub></span></td>
+                                    <td>מתכות כגון <span class="ltr-inline">Mg, Ca, Ba</span></td>
+                                </tr>
+                                <tr>
+                                    <td>מימן בתרכובות (<span class="ltr-inline">H</span>)</td>
+                                    <td><span class="ltr-inline">+1</span></td>
+                                    <td><span class="ltr-inline">H<sub>2</sub>O, NH<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub></span></td>
+                                    <td><strong>חריג:</strong> בהידרידים של מתכות (<span class="ltr-inline">NaH, CaH<sub>2</sub></span>) דרגת החמצון של <span class="ltr-inline">H</span> היא <span class="ltr-inline">-1</span></td>
+                                </tr>
+                                <tr>
+                                    <td>חמצן בתרכובות (<span class="ltr-inline">O</span>)</td>
+                                    <td><span class="ltr-inline">-2</span></td>
+                                    <td><span class="ltr-inline">CO<sub>2</sub>, H<sub>2</sub>O, MnO<sub>4</sub><sup>-</sup></span></td>
+                                    <td><strong>חריגים:</strong> בפרוקסידים (<span class="ltr-inline">H<sub>2</sub>O<sub>2</sub>, Na<sub>2</sub>O<sub>2</sub></span>) הערך <span class="ltr-inline">-1</span>; בתרכובת <span class="ltr-inline">OF<sub>2</sub></span> הערך <span class="ltr-inline">+2</span></td>
+                                </tr>
+                                <tr>
+                                    <td>סכום דרגות החמצון במולקולה ניטרלית</td>
+                                    <td><span class="ltr-inline">0</span></td>
+                                    <td>ב-<span class="ltr-inline">H<sub>2</sub>O</span>: <span class="ltr-inline">2&times;(+1) + (-2) = 0</span></td>
+                                    <td>משמש לחישוב דרגת חמצון של אטומים שאינם קבועים בכלל</td>
+                                </tr>
+                                <tr>
+                                    <td>סכום דרגות החמצון ביון רב-אטומי</td>
+                                    <td>שווה למטען היון</td>
+                                    <td>ב-<span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span>: <span class="ltr-inline">(+7) + 4&times;(-2) = -1</span></td>
+                                    <td>משמש לחישוב דרגת חמצון של האטום המרכזי</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p><strong>יישום קצר על יון מורכב – יון דיכרומט (<span class="ltr-inline">Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup></span>):</strong> נציב את דרגת החמצון של החמצן (<span class="ltr-inline">-2</span>) ונסכום למטען היון (<span class="ltr-inline">-2</span>):</p>
+                    <div class="reaction-banner">
+                        2 &times; Cr + 7 &times; (-2) = -2<br>
+                        2 &times; Cr = +12 &nbsp;&rarr;&nbsp; Cr = +6
+                    </div>
+                    <p>כלומר, דרגת החמצון של כל אטום כרום ביון <span class="ltr-inline">Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup></span> היא <span class="ltr-inline">+6</span>.</p>
+
+                    <h2>שלב 2: זיהוי תהליכי חמצון וחיזור בתגובה מלאה</h2>
+                    <p>
+                        לא כל תגובה כימית היא תגובת חמצון-חיזור. תגובות שבהן אף אטום אינו משנה את דרגת החמצון שלו (כגון תגובות סתירה בין חומצה לבסיס או תגובות שיקוע) אינן תגובות חמצון-חיזור.
+                    </p>
+                    <p>נבחן את תגובת החיזור של תחמוצת ברזל (III) באמצעות פחמן חד-חמצני:</p>
+                    <div class="reaction-banner">
+                        Fe<sub>2</sub>O<sub>3(s)</sub> + 3CO<sub>(g)</sub> &rarr; 2Fe<sub>(s)</sub> + 3CO<sub>2(g)</sub>
+                    </div>
+                    <p>כדי לנתח את התגובה בצורה מסודרת ולמנוע בלבול, נבנה טבלת מעקב אחר דרגות החמצון של כל סוגי האטומים במגיבים ובתוצרים:</p>
+
+                    <div class="table-responsive">
+                        <table class="stoich-table">
+                            <thead>
+                                <tr>
+                                    <th>חומר / חלקיק</th>
+                                    <th>האטום הנבדק</th>
+                                    <th>ד"ח במגיבים</th>
+                                    <th>ד"ח בתוצרים</th>
+                                    <th>שינוי בד"ח (לאטום אחד)</th>
+                                    <th>התהליך שעבר האטום</th>
+                                    <th>תפקיד החומר בתגובה</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="ltr-inline">Fe<sub>2</sub>O<sub>3(s)</sub></span></td>
+                                    <td><span class="ltr-inline">Fe</span></td>
+                                    <td><span class="ltr-inline">+3</span></td>
+                                    <td><span class="ltr-inline">0</span> (ב-<span class="ltr-inline">Fe</span>)</td>
+                                    <td>ירידה של 3 יחידות (<span class="ltr-inline">+3 &rarr; 0</span>)</td>
+                                    <td>חיזור (קבלת <span class="ltr-inline">3e<sup>-</sup></span> לאטום)</td>
+                                    <td><span class="ltr-inline">Fe<sub>2</sub>O<sub>3</sub></span> (היון <span class="ltr-inline">Fe<sup>3+</sup></span> שבו) הוא <strong>המחמצן</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="ltr-inline">CO<sub>(g)</sub></span></td>
+                                    <td><span class="ltr-inline">C</span></td>
+                                    <td><span class="ltr-inline">+2</span></td>
+                                    <td><span class="ltr-inline">+4</span> (ב-<span class="ltr-inline">CO<sub>2</sub></span>)</td>
+                                    <td>עלייה של 2 יחידות (<span class="ltr-inline">+2 &rarr; +4</span>)</td>
+                                    <td>חמצון (מסירת <span class="ltr-inline">2e<sup>-</sup></span> לאטום)</td>
+                                    <td><span class="ltr-inline">CO</span> הוא <strong>המחזר</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="ltr-inline">Fe<sub>2</sub>O<sub>3</sub></span> ו-<span class="ltr-inline">CO</span></td>
+                                    <td><span class="ltr-inline">O</span></td>
+                                    <td><span class="ltr-inline">-2</span></td>
+                                    <td><span class="ltr-inline">-2</span> (ב-<span class="ltr-inline">CO<sub>2</sub></span>)</td>
+                                    <td>ללא שינוי</td>
+                                    <td>אינו משתתף במעבר אלקטרונים</td>
+                                    <td>אטום משקיף מבחינת חמצון-חיזור</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>
+                        <strong>בדיקת שימור אלקטרונים בתגובה:</strong> בתרכובת <span class="ltr-inline">Fe<sub>2</sub>O<sub>3</sub></span> יש שני אטומי ברזל, וכל אחד מהם מקבל 3 אלקטרונים, כלומר סך הכול מתקבלים <span class="ltr-inline">2 &times; 3 = 6</span> אלקטרונים. במקביל, שלוש מולקולות <span class="ltr-inline">CO</span> מוסרות כל אחת 2 אלקטרונים, כלומר סך הכול נמסרים <span class="ltr-inline">3 &times; 2 = 6</span> אלקטרונים. האיזון האלקטרוני נשמר במלואו.
+                    </p>
+
+                    <h2>מקרה מיוחד: תגובת חמצון-חיזור עצמי (דיספרופורציונציה)</h2>
+                    <p>
+                        לעיתים אותו יסוד באותו חומר מגיב עובר במקביל הן חמצון והן חיזור, ומתפצל לשני תוצרים בעלי דרגות חמצון שונות. דוגמה מובהקת לכך היא פירוק מי חמצן:
+                    </p>
+                    <div class="reaction-banner">
+                        2H<sub>2</sub>O<sub>2(aq)</sub> &rarr; 2H<sub>2</sub>O<sub>(l)</sub> + O<sub>2(g)</sub>
+                    </div>
+                    <p>במי חמצן (<span class="ltr-inline">H<sub>2</sub>O<sub>2</sub></span>), דרגת החמצון של החמצן היא <span class="ltr-inline">-1</span>. במהלך הפירוק:</p>
+                    <ul>
+                        <li>חלק מאטומי החמצן יורדים מדרגת חמצון <span class="ltr-inline">-1</span> לדרגת חמצון <span class="ltr-inline">-2</span> (במולקולות <span class="ltr-inline">H<sub>2</sub>O</span>), כלומר עוברים <strong>חיזור</strong>.</li>
+                        <li>החלק האחר של אטומי החמצן עולים מדרגת חמצון <span class="ltr-inline">-1</span> לדרגת חמצון <span class="ltr-inline">0</span> (במולקולת <span class="ltr-inline">O<sub>2</sub></span>), כלומר עוברים <strong>חמצון</strong>.</li>
+                    </ul>
+                    <p>במקרה זה, מי חמצן (<span class="ltr-inline">H<sub>2</sub>O<sub>2</sub></span>) משמשים בתגובה הן כ<strong>מחמצן</strong> והן כ<strong>מחזר</strong>.</p>
+
+                    <h2>שלב 3: איזון תגובת חמצון-חיזור בשיטת מעבר האלקטרונים (דוגמה מלאה)</h2>
+                    <p>
+                        בשאלות רבות בחטיבה העליונה ובמכינות הקדם-אקדמיות נדרש לאזן תגובת חמצון-חיזור בתמיסה מימית, ולשלב את האיזון עם חישוב כמותי (סטוכיומטריה). נדגים שיטת עבודה סדורה על תגובה קלאסית בתמיסה חומצית בין יון פרמנגנט (<span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span>) ליון ברזל (II) (<span class="ltr-inline">Fe<sup>2+</sup></span>).
+                    </p>
+
+                    <div class="callout-box">
+                        <div class="callout-title">ניסוח התגובה הלא-מאוזנת ושאלת החישוב:</div>
+                        <div class="reaction-banner">
+                            MnO<sub>4</sub><sup>-</sup><sub>(aq)</sub> + Fe<sup>2+</sup><sub>(aq)</sub> + H<sup>+</sup><sub>(aq)</sub> &rarr; Mn<sup>2+</sup><sub>(aq)</sub> + Fe<sup>3+</sup><sub>(aq)</sub> + H<sub>2</sub>O<sub>(l)</sub>
+                        </div>
+                        בהמשך לאיזון התגובה, חשבו כמה מולים של אלקטרונים עוברים וכמה מולים של <span class="ltr-inline">Fe<sup>2+</sup><sub>(aq)</sub></span> מגיבים בשלמות עם <span class="ltr-inline">25.0 mL</span> של תמיסת <span class="ltr-inline">KMnO<sub>4</sub></span> בריכוז <span class="ltr-inline">0.020 M</span>.
+                    </div>
+
+                    <h3>מהלך האיזון בטבלה מסודרת</h3>
+                    <div class="table-responsive">
+                        <table class="stoich-table">
+                            <thead>
+                                <tr>
+                                    <th>שלב באיזון</th>
+                                    <th>פעולה מתבצעת</th>
+                                    <th>תוצאה ביניים / ניסוח</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>1. קביעת דרגות חמצון</strong></td>
+                                    <td>מחשבים ד"ח לכל אטום במגיבים ובתוצרים</td>
+                                    <td>ב-<span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span>: <span class="ltr-inline">Mn = +7, O = -2</span>; <span class="ltr-inline">Fe<sup>2+</sup></span>: <span class="ltr-inline">+2</span>; <span class="ltr-inline">Mn<sup>2+</sup></span>: <span class="ltr-inline">+2</span>; <span class="ltr-inline">Fe<sup>3+</sup></span>: <span class="ltr-inline">+3</span>; ב-<span class="ltr-inline">H<sub>2</sub>O</span>: <span class="ltr-inline">H = +1, O = -2</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>2. חישוב שינוי בד"ח</strong></td>
+                                    <td>מזהים אטום מחומצן ואטום מחוזר</td>
+                                    <td><span class="ltr-inline">Mn</span> יורד מ-<span class="ltr-inline">+7</span> ל-<span class="ltr-inline">+2</span> (קבלת <span class="ltr-inline">5e<sup>-</sup></span>); <span class="ltr-inline">Fe</span> עולה מ-<span class="ltr-inline">+2</span> ל-<span class="ltr-inline">+3</span> (מסירת <span class="ltr-inline">1e<sup>-</sup></span>)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>3. השוואת אלקטרונים</strong></td>
+                                    <td>מוצאים מכנה משותף למעבר האלקטרונים (<span class="ltr-inline">5</span>)</td>
+                                    <td>כופלים את היונים <span class="ltr-inline">Fe<sup>2+</sup></span> ו-<span class="ltr-inline">Fe<sup>3+</sup></span> במקדם <span class="ltr-inline">5</span>, ואת <span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span> ו-<span class="ltr-inline">Mn<sup>2+</sup></span> במקדם <span class="ltr-inline">1</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>4. איזון חמצן ומימן</strong></td>
+                                    <td>מאזנים אטומי <span class="ltr-inline">O</span> בעזרת <span class="ltr-inline">H<sub>2</sub>O</span>, ואז <span class="ltr-inline">H</span> בעזרת <span class="ltr-inline">H<sup>+</sup></span></td>
+                                    <td>4 אטומי <span class="ltr-inline">O</span> משמאל מחייבים <span class="ltr-inline">4H<sub>2</sub>O</span> מימין; 8 אטומי <span class="ltr-inline">H</span> מימין מחייבים <span class="ltr-inline">8H<sup>+</sup></span> משמאל</td>
+                                </tr>
+                                <tr class="highlight-final">
+                                    <td><strong>5. בדיקת מטען כולל</strong></td>
+                                    <td>בודקים שסכום המטענים זהה בשני אגפי המשוואה</td>
+                                    <td>צד שמאל: <span class="ltr-inline">(-1) + 5&times;(+2) + 8&times;(+1) = +17</span>; צד ימין: <span class="ltr-inline">(+2) + 5&times;(+3) = +17</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p><strong>התגובה המאוזנת במלואה:</strong></p>
+                    <div class="reaction-banner">
+                        MnO<sub>4</sub><sup>-</sup><sub>(aq)</sub> + 5Fe<sup>2+</sup><sub>(aq)</sub> + 8H<sup>+</sup><sub>(aq)</sub> &rarr; Mn<sup>2+</sup><sub>(aq)</sub> + 5Fe<sup>3+</sup><sub>(aq)</sub> + 4H<sub>2</sub>O<sub>(l)</sub>
+                    </div>
+                    <p>
+                        <strong>זיהוי תפקידים:</strong> יון הפרמנגנט (<span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span>) הוא <strong>המחמצן</strong> (אטום ה-<span class="ltr-inline">Mn</span> בו עובר חיזור), ויון הברזל (<span class="ltr-inline">Fe<sup>2+</sup></span>) הוא <strong>המחזר</strong> (עובר חמצון ל-<span class="ltr-inline">Fe<sup>3+</sup></span>).
+                    </p>
+
+                    <h3>פתרון השאלה הכמותית (חיבור לסטוכיומטריה)</h3>
+                    <ol>
+                        <li>
+                            <strong>חישוב מספר המולים של יון הפרמנגנט (<span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span>):</strong> נמיר תחילה את הנפח ממיליליטרים לליטרים (<span class="ltr-inline">25.0 mL = 0.0250 L</span>), ונציב בנוסחת הריכוז המולרי (<span class="ltr-inline">n = C &times; V</span>):
+                            <div class="reaction-banner">n(MnO<sub>4</sub><sup>-</sup>) = 0.020 M &times; 0.0250 L = 5.0 &times; 10<sup>-4</sup> mol</div>
+                        </li>
+                        <li>
+                            <strong>חישוב מספר המולים של <span class="ltr-inline">Fe<sup>2+</sup><sub>(aq)</sub></span> שהגיבו:</strong> מהמשוואה המאוזנת עולה כי יחס המולים הוא <span class="ltr-inline">MnO<sub>4</sub><sup>-</sup> : Fe<sup>2+</sup> = 1 : 5</span>:
+                            <div class="reaction-banner">n(Fe<sup>2+</sup>) = 5 &times; 5.0 &times; 10<sup>-4</sup> mol = 2.5 &times; 10<sup>-3</sup> mol</div>
+                        </li>
+                        <li>
+                            <strong>חישוב מספר המולים של אלקטרונים שעברו בתגובה:</strong> כל מול של <span class="ltr-inline">MnO<sub>4</sub><sup>-</sup></span> מקבל 5 מולים של אלקטרונים (וכל מול של <span class="ltr-inline">Fe<sup>2+</sup></span> מוסר מול אחד של אלקטרונים):
+                            <div class="reaction-banner">n(e<sup>-</sup>) = 5 &times; 5.0 &times; 10<sup>-4</sup> mol = 2.5 &times; 10<sup>-3</sup> mol</div>
+                        </li>
+                    </ol>
+                    <p>
+                        <strong>תשובה סופית:</strong> בתגובה הגיבו <span class="ltr-inline">2.5 &times; 10<sup>-3</sup> mol</span> של יוני <span class="ltr-inline">Fe<sup>2+</sup><sub>(aq)</sub></span>, ועברו <span class="ltr-inline">2.5 &times; 10<sup>-3</sup> mol</span> של אלקטרונים.
+                    </p>
+
+                    <h2>דגשים למניעת שגיאות נפוצות בפתרון תרגילים</h2>
+                    <ul>
+                        <li><strong>בדיקת מאזן מטענים בסיום האיזון:</strong> בתגובות יוניות בתמיסה, שוויון מספר האטומים אינו מספיק. יש לוודא תמיד שסכום המטענים החשמליים בצד המגיבים שווה לסכום המטענים בצד התוצרים.</li>
+                        <li><strong>הבחנה בין דרגת חמצון של אטום בודד לסך האטומים בנוסחה:</strong> כאשר מופיע יותר מאטום אחד מאותו יסוד במולקולה (למשל שני אטומי כרום ב-<span class="ltr-inline">Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup></span> או שני אטומי ברזל ב-<span class="ltr-inline">Fe<sub>2</sub>O<sub>3</sub></span>), דרגת החמצון מוגדרת <strong>עבור אטום אחד בלבד</strong>, אך בחישוב האלקטרונים יש להכפיל במספר האטומים המשתתפים.</li>
+                        <li><strong>הבחנה בין זיהוי המחמצן או המחזר לבין התוצר:</strong> המחמצן והמחזר הם תמיד <strong>חומרים מצד המגיבים</strong> בלבד, ולא חומרים מצד התוצרים.</li>
+                        <li><strong>שמירה על יחידות מידה:</strong> בשאלות המשלבות חמצון-חיזור עם חישובי מולים, יש להקפיד על המרת נפח לליטרים ורישום יחידות מידה מפורשות בכל שלב. להרחבה על ארגון חישובים כמותיים, ראו את <a href="stoichiometry.html">המדריך לפתרון שאלות סטוכיומטריה</a>.</li>
+                    </ul>
+
+                    <h2>שאלות נפוצות בנושא חמצון-חיזור</h2>
+                    <div class="article-faq-list">
+                        <details class="article-faq-item">
+                            <summary>מה ההבדל בין דרגת חמצון של אטום לבין מטען של יון?</summary>
+                            <div class="article-faq-answer">
+                                מטען של יון הוא מטען חשמלי ממשי של חלקיק שאיבד או קיבל אלקטרונים במלואם ונכתב עם המספר לפני הסימן (כמו <span class="ltr-inline">Fe<sup>3+</sup></span>). לעומת זאת, דרגת חמצון היא ערך חשבונאי פורמלי המשמש גם עבור אטומים הקשורים בקשרים קוולנטיים, ונכתבת עם הסימן לפני המספר (כמו <span class="ltr-inline">+3</span>).
+                            </div>
+                        </details>
+                        <details class="article-faq-item">
+                            <summary>כיצד יודעים מיד אם תגובה היא תגובת חמצון-חיזור?</summary>
+                            <div class="article-faq-answer">
+                                מחשבים את דרגות החמצון של האטומים במגיבים ובתוצרים. אם לפחות יסוד אחד שינה את דרגת החמצון שלו (עלה או ירד), התגובה היא תגובת חמצון-חיזור. מנגד, הופעת יסוד חופשי (דרגת חמצון <span class="ltr-inline">0</span>) באחד הצדדים כאשר בצד השני אותו יסוד נמצא בתרכובת מצביעה באופן מיידי על תגובת חמצון-חיזור.
+                            </div>
+                        </details>
+                        <details class="article-faq-item">
+                            <summary>מדוע בתגובות מסוימות מופיעים יוני H⁺(aq) או OH⁻(aq) בתהליך האיזון?</summary>
+                            <div class="article-faq-answer">
+                                כאשר תגובת חמצון-חיזור מתרחשת בתמיסה מימית חומצית או בסיסית, מולקולות המים והיונים שבתמיסה (<span class="ltr-inline">H<sup>+</sup></span> בסביבה חומצית או <span class="ltr-inline">OH<sup>-</sup></span> בסביבה בסיסית) משתתפים באופן פעיל ביצירת התוצרים ובשמירה על שימור החומר והמטען.
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Internal Contextual Links -->
+                    <div class="related-tracks-box">
+                        <h3>מדריכים ומסלולי לימוד רלוונטיים באתר:</h3>
+                        <div class="related-tracks-links">
+                            <a href="../index.html#tracks" class="related-track-pill">🎓 הכנה לבגרות בכימיה (5 יח"ל)</a>
+                            <a href="../index.html#tracks" class="related-track-pill">⚗️ כימיה כללית ומכינות קדם-אקדמיות</a>
+                            <a href="stoichiometry.html" class="related-track-pill">📊 מדריך לפתרון שאלות סטוכיומטריה</a>
+                            <a href="../index.html#methodology" class="related-track-pill">📘 שיטת הלימוד של עידית</a>
+                        </div>
+                    </div>
+
+                    <!-- Article CTA Box -->
+                    <div class="article-cta-box">
+                        <h3>לסיכום והכוונה אישית</h3>
+                        <p>
+                            הצלחה בלימודי הכימיה נבנית מהבנה ברורה של המנגנון שברמת החלקיקים ותרגול מובנה. לקראת מבחן מחצית, מתכונת, בגרות (5 יח"ל) או קורס אקדמי – מוזמנים לתאם שיעור ממוקד.
+                        </p>
+                        <div class="article-cta-buttons">
+                            <a href="https://wa.me/972502719917?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A2%D7%99%D7%93%D7%99%D7%AA%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%97%D7%9E%D7%A6%D7%95%D7%9F-%D7%97%D7%99%D7%96%D7%95%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8" target="_blank" class="btn-wa-article">
+                                💬 שלחו הודעת WhatsApp לתיאום
+                            </a>
+                            <a href="tel:050-271-9917" class="btn-call-article">
+                                📞 050-271-9917
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background:var(--primary); color:#94A3B8; padding:2.5rem 0; text-align:center; font-size:0.95rem;">
+        <div class="container">
+            <p style="margin-bottom:0.5rem; color:#FFFFFF; font-weight:700;">עידית – מורה פרטית לכימיה ברמת גן ואונליין</p>
+            <p>רמת גן | טלפון: <a href="tel:050-271-9917" style="color:var(--accent); text-decoration:none;">050-271-9917</a></p>
+            <p style="margin-top:1rem; font-size:0.85rem;">&copy; 2026 עידית. כל הזכויות שמורות. | <a href="../accessibility.html" style="color:#CBD5E1;">הצהרת נגישות</a> | <a href="../privacy.html" style="color:#CBD5E1;">מדיניות פרטיות</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
